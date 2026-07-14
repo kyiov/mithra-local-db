@@ -1,0 +1,22 @@
+[
+  {"soal":"Apa ibukota Indonesia?","a":"Jakarta","b":"Surabaya","c":"Bandung","d":"Medan","jawaban":"a"},
+  {"soal":"Planet terbesar di tata surya?","a":"Mars","b":"Saturnus","c":"Jupiter","d":"Uranus","jawaban":"c"},
+  {"soal":"Siapa presiden pertama Indonesia?","a":"Soeharto","b":"Soekarno","c":"Habibie","d":"Megawati","jawaban":"b"},
+  {"soal":"Berapa jumlah provinsi di Indonesia (2024)?","a":"34","b":"36","c":"38","d":"40","jawaban":"c"},
+  {"soal":"Gunung tertinggi di Indonesia?","a":"Semeru","b":"Rinjani","c":"Jayawijaya","d":"Kerinci","jawaban":"c"},
+  {"soal":"Hewan nasional Indonesia?","a":"Harimau","b":"Komodo","c":"Elang Jawa","d":"Orangutan","jawaban":"b"},
+  {"soal":"Apa rumus luas lingkaran?","a":"2πr","b":"πr²","c":"πd","d":"2πr²","jawaban":"b"},
+  {"soal":"Bahasa pemrograman yang dibuat oleh Guido van Rossum?","a":"Java","b":"C++","c":"Python","d":"Ruby","jawaban":"c"},
+  {"soal":"Negara terluas di dunia?","a":"China","b":"Amerika","c":"Kanada","d":"Rusia","jawaban":"d"},
+  {"soal":"Siapa penemu listrik?","a":"Edison","b":"Tesla","c":"Faraday","d":"Franklin","jawaban":"c"},
+  {"soal":"Apa satuan gaya dalam SI?","a":"Joule","b":"Watt","c":"Newton","d":"Pascal","jawaban":"c"},
+  {"soal":"Dalam Naruto, siapa guru Tim 7?","a":"Asuma","b":"Kakashi","c":"Guy","d":"Iruka","jawaban":"b"},
+  {"soal":"Apa nama samudra terbesar?","a":"Atlantik","b":"Hindia","c":"Pasifik","d":"Arktik","jawaban":"c"},
+  {"soal":"Berapa hasil 15 × 15?","a":"200","b":"215","c":"225","d":"250","jawaban":"c"},
+  {"soal":"Sungai terpanjang di dunia?","a":"Amazon","b":"Nil","c":"Mississippi","d":"Yangtze","jawaban":"b"},
+  {"soal":"Anime One Piece, siapa kapten Topi Jerami?","a":"Zoro","b":"Sanji","c":"Luffy","d":"Nami","jawaban":"c"},
+  {"soal":"Unsur kimia dengan simbol Fe?","a":"Fluorin","b":"Fosfor","c":"Besi","d":"Fermium","jawaban":"c"},
+  {"soal":"Candi terbesar di dunia ada di?","a":"Kamboja","b":"India","c":"Indonesia","d":"Myanmar","jawaban":"c"},
+  {"soal":"Apa kepanjangan HTML?","a":"Hyper Text Markup Language","b":"High Tech Machine Learning","c":"Hyper Transfer Mail Link","d":"Home Tool Markup Language","jawaban":"a"},
+  {"soal":"Tahun berapa Indonesia merdeka?","a":"1942","b":"1945","c":"1949","d":"1950","jawaban":"b"}
+]
